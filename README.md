@@ -1,24 +1,28 @@
-# Social AI Tools — Open-Source Creator & Video AI Suite
+# Social AI Tools — Open-Source AI, Social Media & Developer Suite
 
-Welcome to **Social AI Tools** (`social-ai-tools`) — building **free, privacy-first, open-source AI tools** for video creators, social media managers, and digital brands.
-
----
-
-### Featured Tool: [VisionUpscale AI](https://github.com/social-ai-tools/vision-upscale-ai)
-> **Free & Open-Source Alternative to Topaz Video AI** — Powered by **WebGL2**, **Apple Silicon VideoToolbox**, **FFmpeg**, and **Real-ESRGAN Neural Models**.
-
-- **100% Free Browser 1080p & WebGL2 Demo:** [vision-upscale-web.vercel.app](https://vision-upscale-web.vercel.app)
-- **Cinema-Grade Quality:** Contrast Adaptive Sharpening, Low-Light Denoising, and 4K/8K 60fps Pro Desktop Architecture
-- **Zero Cloud Upload Privacy:** Video stays strictly on your own device (WebGL2 GPU & Local Mac/PC)
+Welcome to **Social AI Tools** (`social-ai-tools`) — an open-source hub building **free, fast, privacy-first AI tools** across **Social Media Automation**, **Developer Productivity**, and **Creator Media Workflows**.
 
 ---
 
-### Upcoming Open-Source Tools Roadmap
-- AI Reel & Shorts Auto-Enhancer
-- Creator Metadata & Hook Optimizer
-- Multi-Platform Social Media Automation Utilities
+### What We Build
+- **Social Media & Growth Tools:** Content workflow helpers, engagement analytics, scheduling automation, and creator growth utilities.
+- **Developer & AI Agent Utilities:** Open-source CLI tools, web apps, workflow automations, and local-first AI integrations.
+- **Creator Video & Media Apps:** Browser WebGL2 & local GPU tools with zero forced cloud uploads.
 
 ---
 
-### Connect & Pro Licensing
-- **Live Web App & Pro Inquiry:** https://vision-upscale-web.vercel.app
+### Featured Release: [VisionUpscale AI](https://github.com/social-ai-tools/vision-upscale-ai)
+> **Free & Open-Source Alternative to Topaz Video AI** — Client-side **WebGL2 GPU** upscaling + Pro Desktop 4K/8K 60fps architecture.
+
+- **Live Free Web App:** [vision-upscale-web.vercel.app](https://vision-upscale-web.vercel.app)
+- **Highlights:** Zero uploads, live Before/After GPU preview, and consultation-first Pro licensing.
+
+---
+
+### Topics We Focus On
+`open-source` · `ai-tools` · `social-media-automation` · `developer-tools` · `ai-agents` · `creator-tools` · `workflow-automation` · `privacy-first` · `local-ai` · `web-tools`
+
+---
+
+### Live Portal & Inquiries
+- **Web Portal:** https://vision-upscale-web.vercel.app
